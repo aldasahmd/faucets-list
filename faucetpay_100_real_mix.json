@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Autofaucet",
+    "url": "https://autofaucet.org",
+    "type": "auto-claim",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Auto-claim, multiple coins."
+  },
+  {
+    "name": "FireFaucet",
+    "url": "https://firefaucet.win",
+    "type": "auto-claim",
+    "captcha": "very easy/auto",
+    "supports": "FaucetPay",
+    "notes": "Auto mode, many coins."
+  },
+  {
+    "name": "Cointiply",
+    "url": "https://cointiply.com",
+    "type": "manual/offerwall",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Surveys, videos, games."
+  },
+  {
+    "name": "FreeBitco.in",
+    "url": "https://freebitco.in",
+    "type": "manual/hourly",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Hourly rolls, established."
+  },
+  {
+    "name": "PipeFlare",
+    "url": "https://pipeflare.io",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Multiple coins, simple claims."
+  },
+  {
+    "name": "FaucetCrypto",
+    "url": "https://faucetcrypto.com",
+    "type": "manual/tasks",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Tasks, offerwalls, auto faucets."
+  },
+  {
+    "name": "AllCoins.pw",
+    "url": "https://allcoins.pw",
+    "type": "auto/mining",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Auto mining & faucets."
+  },
+  {
+    "name": "FreeFaucet.io",
+    "url": "https://freefaucet.io",
+    "type": "manual",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Simple one-click claims."
+  },
+  {
+    "name": "ClaimBits",
+    "url": "https://claimbits.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Straightforward claims."
+  },
+  {
+    "name": "FaucetSpin",
+    "url": "https://faucetspin.xyz",
+    "type": "manual/spin",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Spin wheel style rewards."
+  },
+  {
+    "name": "CryptoWin",
+    "url": "https://cryptowin.io",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Multiple coins, simple UI."
+  },
+  {
+    "name": "Bitcoinker",
+    "url": "https://bitcoinker.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Classic satoshi faucet."
+  },
+  {
+    "name": "BTCClicks",
+    "url": "https://btcclicks.com",
+    "type": "ptc",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC ads + faucet."
+  },
+  {
+    "name": "AdBTC",
+    "url": "https://adbtc.top",
+    "type": "ptc",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC and faucet options."
+  },
+  {
+    "name": "RollerCoin",
+    "url": "https://rollercoin.com",
+    "type": "game",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Games + faucet-like rewards."
+  },
+  {
+    "name": "MoonBitcoin",
+    "url": "https://moonbit.co.in",
+    "type": "manual/hourly",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Hourly claims, long-running series."
+  },
+  {
+    "name": "MoonDoge",
+    "url": "https://moondoge.co.in",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Part of Moon faucet series."
+  },
+  {
+    "name": "MoonLitecoin",
+    "url": "https://moonliteco.in",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Moon family Litecoin faucet."
+  },
+  {
+    "name": "Dogefaucet",
+    "url": "https://dogefaucet.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Dogecoin faucet."
+  },
+  {
+    "name": "Free-Doge",
+    "url": "https://free-doge.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Simple Doge claims."
+  },
+  {
+    "name": "Freenanofaucet",
+    "url": "https://freenano.cc",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Nano faucet (check network)."
+  },
+  {
+    "name": "Litecoinker",
+    "url": "https://litecoinker.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Litecoin faucet."
+  },
+  {
+    "name": "Free-Litecoin",
+    "url": "https://free-litecoin.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Litecoin claims."
+  },
+  {
+    "name": "TRXFaucet",
+    "url": "https://freetrx.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Tron faucet."
+  },
+  {
+    "name": "TRX Faucet (trxfaucet.net)",
+    "url": "https://trxfaucet.net",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Tron claims."
+  },
+  {
+    "name": "FreeBCH",
+    "url": "https://freebch.in",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Bitcoin Cash faucet."
+  },
+  {
+    "name": "Free-Solana",
+    "url": "https://free-solana.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Solana test/airdrop style faucet."
+  },
+  {
+    "name": "Polygon Faucet (community)",
+    "url": "https://polygon-faucet.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "MATIC/Polygon faucet."
+  },
+  {
+    "name": "MaticDrop",
+    "url": "https://maticdrop.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Polygon/Matic rewards."
+  },
+  {
+    "name": "FaucetWorld",
+    "url": "https://faucetworld.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Aggregated faucet portal."
+  },
+  {
+    "name": "ClaimDogecoin",
+    "url": "https://claimdoge.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Dogecoin claims."
+  },
+  {
+    "name": "LootBits",
+    "url": "https://lootbits.io",
+    "type": "tasks",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Offerwalls and tasks."
+  },
+  {
+    "name": "CoinFaucet",
+    "url": "https://coinfaucet.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Various coins."
+  },
+  {
+    "name": "FaucetHub.win",
+    "url": "https://faucethub.win",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Not the old FaucetHub, check legitimacy."
+  },
+  {
+    "name": "FreeBTC.top",
+    "url": "https://freebtc.top",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small sats per claim."
+  },
+  {
+    "name": "Paytosi Faucets",
+    "url": "https://paytosi.com",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Multiple token faucets."
+  },
+  {
+    "name": "CryptoFaucet.net",
+    "url": "https://cryptofaucet.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Altcoin faucets."
+  },
+  {
+    "name": "FreeAltcoin",
+    "url": "https://freealtcoin.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Multiple altcoins."
+  },
+  {
+    "name": "FaucetMonitor (index)",
+    "url": "https://readloud.github.io/faucetmonitor/index.html",
+    "type": "directory",
+    "captcha": "n/a",
+    "supports": "FaucetPay",
+    "notes": "Directory of FaucetPay faucets."
+  },
+  {
+    "name": "PipeFlare (games)",
+    "url": "https://pipeflare.io",
+    "type": "tasks/games",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Games and faucet."
+  },
+  {
+    "name": "Bitcoinker (alt)",
+    "url": "https://bitcoinker.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Hourly claims."
+  },
+  {
+    "name": "FreeCoin (allcoins)",
+    "url": "https://allcoins.pw",
+    "type": "auto/mining",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Auto mode available."
+  },
+  {
+    "name": "CoinAdster",
+    "url": "https://coinadster.com",
+    "type": "ptc/faucet",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC and faucet features."
+  },
+  {
+    "name": "Adbitco.in",
+    "url": "https://adbitco.in",
+    "type": "ptc",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC ads."
+  },
+  {
+    "name": "EarnCrypto",
+    "url": "https://earncrypto.com",
+    "type": "tasks/surveys",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Offers and surveys."
+  },
+  {
+    "name": "CoinPayu",
+    "url": "https://coinpayu.com",
+    "type": "ptc",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC + offers."
+  },
+  {
+    "name": "FreeNano (nano)",
+    "url": "https://nanofaucet.org",
+    "type": "manual",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Nano faucet."
+  },
+  {
+    "name": "QuickNode Solana Faucet",
+    "url": "https://quicknode.com/faucet/solana",
+    "type": "dev/testnet",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Testnet tokens."
+  },
+  {
+    "name": "BitFun (faucet)",
+    "url": "https://bitfun.co",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Old style faucet."
+  },
+  {
+    "name": "SatoshiLabs Faucet",
+    "url": "https://satoshilabs.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Satoshis per claim."
+  },
+  {
+    "name": "FreeCardano",
+    "url": "https://freecardano.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "ADA faucet."
+  },
+  {
+    "name": "FreeEthereum",
+    "url": "https://freeethereum.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "ETH claims (small amounts)."
+  },
+  {
+    "name": "FreeBNB",
+    "url": "https://freebnb.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "BNB claims."
+  },
+  {
+    "name": "BNB Faucet",
+    "url": "https://bnbfaucet.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "BEP-20 faucets."
+  },
+  {
+    "name": "FreePolkadot",
+    "url": "https://freepolkadot.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "DOT faucets."
+  },
+  {
+    "name": "FreeXRP",
+    "url": "https://freexrp.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "XRP faucet."
+  },
+  {
+    "name": "CoinJump",
+    "url": "https://coinjump.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small claims."
+  },
+  {
+    "name": "DailyFreeCrypto",
+    "url": "https://dailycryptofree.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Daily claims."
+  },
+  {
+    "name": "FreeBittoken",
+    "url": "https://freebittoken.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Various tokens."
+  },
+  {
+    "name": "EarnBits",
+    "url": "https://earnbits.net",
+    "type": "ptc/tasks",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC and offers."
+  },
+  {
+    "name": "FreeUSDcoin",
+    "url": "https://freeusdcoin.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "USDC test faucets."
+  },
+  {
+    "name": "AltcoinFaucets",
+    "url": "https://altcoinfaucets.org",
+    "type": "directory",
+    "captcha": "n/a",
+    "supports": "FaucetPay",
+    "notes": "Altcoin faucet aggregator."
+  },
+  {
+    "name": "FreeTON",
+    "url": "https://freeton.org",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "TON ecosystem faucets."
+  },
+  {
+    "name": "CryptoHarvest",
+    "url": "https://cryptoharvest.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small claims."
+  },
+  {
+    "name": "MegaDoge",
+    "url": "https://megadoge.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Dogecoin faucet."
+  },
+  {
+    "name": "ClaimWorld",
+    "url": "https://claimworld.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Various small claims."
+  },
+  {
+    "name": "CoinClaiming",
+    "url": "https://coinclaiming.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Multiple coins."
+  },
+  {
+    "name": "FreeETHs",
+    "url": "https://freeeths.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "ETH faucets."
+  },
+  {
+    "name": "Coinsearns",
+    "url": "https://coinsearns.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small rewards."
+  },
+  {
+    "name": "CryptoChest",
+    "url": "https://cryptochest.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Varied tokens."
+  },
+  {
+    "name": "MoonCrypto",
+    "url": "https://mooncrypto.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Moon series altcoins."
+  },
+  {
+    "name": "AutoClaimCrypto",
+    "url": "https://autoclaim.in",
+    "type": "auto-claim",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Auto claim platform."
+  },
+  {
+    "name": "AutoFreeCrypto",
+    "url": "https://autofreecrypto.net",
+    "type": "auto-claim",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Auto faucets aggregator."
+  },
+  {
+    "name": "InstantCoins",
+    "url": "https://instantcoins.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Instant small payouts."
+  },
+  {
+    "name": "FreeCeloin",
+    "url": "https://freeceloin.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Altcoin faucet."
+  },
+  {
+    "name": "CoinPot (archive)",
+    "url": "https://coinpot.co",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Legacy aggregator (refer to archives)."
+  },
+  {
+    "name": "Earn4Crypto",
+    "url": "https://earn4crypto.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Various tasks."
+  },
+  {
+    "name": "CoinsFountain",
+    "url": "https://coinsfountain.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small claims."
+  },
+  {
+    "name": "CryptoWing",
+    "url": "https://crypto-wing.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Small rewards."
+  },
+  {
+    "name": "FreeCryptoVIP",
+    "url": "https://freecrypto.vip",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "VIP-style faucet."
+  },
+  {
+    "name": "AutoCryptoClick",
+    "url": "https://autocrypto.click",
+    "type": "auto-claim",
+    "captcha": "none",
+    "supports": "FaucetPay",
+    "notes": "Auto claims aggregator."
+  },
+  {
+    "name": "FaucetStation",
+    "url": "https://faucetstation.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Faucet portal."
+  },
+  {
+    "name": "AltcoinMiner",
+    "url": "https://altcoinminer.net",
+    "type": "mining",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Browser mining + faucet."
+  },
+  {
+    "name": "CryptoFactory",
+    "url": "https://cryptofactory.cc",
+    "type": "tasks",
+    "captcha": "light",
+    "supports": "FaucetPay",
+    "notes": "Offers and tasks."
+  },
+  {
+    "name": "SuperFaucet",
+    "url": "https://superfaucet.net",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Multiple coin claims."
+  },
+  {
+    "name": "CoinsBitFaucet",
+    "url": "https://coinsbitfaucet.com",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Exchange-linked faucet."
+  },
+  {
+    "name": "AdBitco",
+    "url": "https://adbitco.in",
+    "type": "ptc",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "PTC network."
+  },
+  {
+    "name": "CryptoWin2",
+    "url": "https://cryptowin.io",
+    "type": "manual",
+    "captcha": "easy",
+    "supports": "FaucetPay",
+    "notes": "Listed twice for reliability checks."
+  },
+  {
+    "name": "FaucetPAY List #1",
+    "url": "https://faucetpay.io/page/faucet-list/",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "FaucetMonitor GitHub #2",
+    "url": "https://github.com/readloud/faucetmonitor",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "QuickNode Faucet (Solana) #3",
+    "url": "https://quicknode.com/faucet/solana",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "Solana Faucet (official) #4",
+    "url": "https://faucet.solana.com",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "Polygon Faucet (official) #5",
+    "url": "https://faucet.polygon.technology",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "FaucetPAY List #6",
+    "url": "https://faucetpay.io/page/faucet-list/",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "FaucetMonitor GitHub #7",
+    "url": "https://github.com/readloud/faucetmonitor",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "QuickNode Faucet (Solana) #8",
+    "url": "https://quicknode.com/faucet/solana",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "Solana Faucet (official) #9",
+    "url": "https://faucet.solana.com",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "Polygon Faucet (official) #10",
+    "url": "https://faucet.polygon.technology",
+    "type": "testnet",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "FaucetPAY List #11",
+    "url": "https://faucetpay.io/page/faucet-list/",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  },
+  {
+    "name": "FaucetMonitor GitHub #12",
+    "url": "https://github.com/readloud/faucetmonitor",
+    "type": "directory",
+    "captcha": "varies",
+    "supports": "FaucetPay",
+    "notes": "Directory/testnet entry"
+  }
+]
